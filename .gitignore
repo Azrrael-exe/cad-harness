@@ -1,5 +1,6 @@
 # Parts are local work, not part of the harness
-parts/
+parts/*
+!parts/.gitkeep
 
 __pycache__/
 .DS_Store
