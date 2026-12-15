@@ -1,0 +1,7 @@
+# Parts are local work, not part of the harness
+parts/
+
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+*.3mf

@@ -1,0 +1,56 @@
+# Common FDM materials: a guide for RECOMMENDING one in the brief when the function requires it.
+# max_service_temp: approximate, below the heat deflection temperature (HDT). Typical values; brands vary.
+# snap_strain: design strain for cantilever snap fits (conservative).
+
+materials:
+  PLA:
+    max_service_temp: 50
+    stiffness: high
+    toughness: low (brittle)
+    outdoor_uv: not recommended
+    snap_strain: 0.02
+    use_for: indoor parts, prototypes, dimensional accuracy
+    avoid: cars in the sun, near motors or heat sources, clips used often
+  PETG:
+    max_service_temp: 65
+    stiffness: medium
+    toughness: good
+    outdoor_uv: acceptable
+    snap_strain: 0.035
+    use_for: functional parts, clips, humidity, tough general use
+    avoid: very high precision (strings), long bridges
+  ASA:
+    max_service_temp: 85
+    stiffness: medium
+    toughness: good
+    outdoor_uv: excellent
+    snap_strain: 0.03
+    use_for: outdoor, sun, moderate heat
+    avoid: large parts without an enclosed printer (warps)
+  ABS:
+    max_service_temp: 85
+    stiffness: medium
+    toughness: good
+    outdoor_uv: poor
+    snap_strain: 0.03
+    use_for: moderate heat, acetone smoothing
+    avoid: outdoor sun, open printers
+  TPU:
+    max_service_temp: 60
+    stiffness: flexible (Shore ~95A)
+    toughness: very high
+    outdoor_uv: acceptable
+    snap_strain: null   # not applicable: design for compression or elasticity
+    use_for: dampers, gaskets, sleeves, non-slip feet
+    avoid: fine tolerances, bridges
+  PA-CF:
+    max_service_temp: 120
+    stiffness: very high
+    toughness: good
+    outdoor_uv: good
+    snap_strain: 0.015
+    use_for: structural and hot parts
+    avoid: without a hardened nozzle and drying (operator's call)
+
+notes:
+  food_contact: "No FDM part is truly food-safe: the gaps between layers trap bacteria. For brief contact: certified PETG or PLA plus a coating."

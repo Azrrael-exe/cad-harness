@@ -1,0 +1,41 @@
+# Generic FDM design values (mm).
+# Reference: 0.4 nozzle, 0.2 layer. The operator picks the real printer,
+# so clearances are modeled as parameters the operator can tune.
+
+reference:
+  nozzle: 0.4
+  layer: 0.2
+
+walls:
+  wall_min: 0.8             # 2 lines
+  wall_structural: 1.6      # 4 lines; 2.0-2.4 for loaded parts
+  floor_roof_min: 0.8       # 4 layers
+  feature_min: 0.8          # thinnest pin, rib or letter that prints well
+
+overhang:
+  max_angle_deg: 45         # measured from vertical
+  bridge_max: 10            # unsupported horizontal span
+  horizontal_hole_teardrop_from: 6   # Ø from which to use a teardrop or flat roof
+
+edges:
+  bed_chamfer: 0.5          # against elephant's foot on edges touching the bed
+  loaded_inner_radius: 1.0  # inside corners under stress
+
+clearances:                 # TOTAL clearance on diameter (shaft in hole), or per side for flat mating parts
+  press: 0.0                # printed part into printed part
+  snug_slide: 0.15
+  slide: 0.3
+  loose: 0.5
+  print_in_place: 0.4       # gap between moving parts printed together (per side)
+  bearing_press: 0.1        # added to the bearing OD (vertical bore); verify with a test print
+  metal_shaft_free: 0.3     # added to the shaft Ø so it turns
+
+text:
+  min_height: 5
+  emboss: 0.6               # 3 layers
+  engrave: 0.4
+
+reference_envelope:         # only a warning, never a failure
+  x: 220
+  y: 220
+  z: 250

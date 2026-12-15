@@ -1,0 +1,18 @@
+# Common deep-groove ball bearings (ISO 15): [bore d, outer D, width B] in mm.
+# Press-fit housing: D + clearances.bearing_press (fdm-design.yaml).
+# Shaft turning inside: d - 0 (metal) or d - 0.1 (printed, tune).
+
+bearings:
+  "623":  [3, 10, 4]
+  "624":  [4, 13, 5]
+  "625":  [5, 16, 5]
+  "626":  [6, 19, 6]
+  "608":  [8, 22, 7]
+  "688":  [8, 16, 5]
+  "6800": [10, 19, 5]
+  "6000": [10, 26, 8]
+  "6001": [12, 28, 8]
+  "6200": [10, 30, 9]
+  "6900": [10, 22, 6]
+  "6901": [12, 24, 6]
+  "6002": [15, 32, 9]

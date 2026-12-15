@@ -1,0 +1,71 @@
+# Metric fasteners for FDM parts (mm).
+# clearance_fdm: recommended printed through hole (ISO 273 normal; FDM holes print slightly undersize).
+#   In SolidCraft, solid.hole {"clearance":"M3","fit":"normal"} gives the same values.
+# pilot_plastic: hole for a screw threading directly into the plastic (few assembly cycles).
+# head_*: [diameter, height]. countersunk: ISO 10642 head diameter at 90°.
+# nut: [across flats, thickness] ISO 4032; pocket = across flats + nut_clearance.
+
+nut_clearance: 0.3
+head_clearance: 0.6         # added to the head Ø of a counterbore
+head_extra_depth: 0.3
+
+metric:
+  M2:
+    clearance_fdm: 2.4
+    pilot_plastic: 1.7
+    head_socket: [3.8, 2.0]       # ISO 4762
+    head_button: [3.5, 1.1]       # ISO 7380
+    countersunk: 4.4
+    nut: [4.0, 1.6]
+  M2.5:
+    clearance_fdm: 2.9
+    pilot_plastic: 2.1
+    head_socket: [4.5, 2.5]
+    head_button: [4.7, 1.3]
+    countersunk: 5.5
+    nut: [5.0, 2.0]
+  M3:
+    clearance_fdm: 3.4
+    pilot_plastic: 2.6
+    head_socket: [5.5, 3.0]
+    head_button: [5.7, 1.65]
+    countersunk: 6.72
+    nut: [5.5, 2.4]
+  M4:
+    clearance_fdm: 4.5
+    pilot_plastic: 3.4
+    head_socket: [7.0, 4.0]
+    head_button: [7.6, 2.2]
+    countersunk: 8.96
+    nut: [7.0, 3.2]
+  M5:
+    clearance_fdm: 5.5
+    pilot_plastic: 4.3
+    head_socket: [8.5, 5.0]
+    head_button: [9.5, 2.75]
+    countersunk: 11.2
+    nut: [8.0, 4.7]
+  M6:
+    clearance_fdm: 6.6
+    pilot_plastic: 5.1
+    head_socket: [10.0, 6.0]
+    head_button: [10.5, 3.3]
+    countersunk: 13.44
+    nut: [10.0, 5.2]
+  M8:
+    clearance_fdm: 9.0
+    pilot_plastic: 6.9
+    head_socket: [13.0, 8.0]
+    head_button: [14.0, 4.4]
+    countersunk: 17.92
+    nut: [13.0, 6.8]
+
+# Wood / tapping screws (ISO 7050 countersunk, 90°). For fixing printed parts to wood.
+# clearance_fdm: printed through hole for the shank. countersunk: head Ø (theoretical max) + 0.3 FDM clearance.
+wood:
+  ST3.5:
+    nominal: 3.5
+    clearance_fdm: 4.0
+    head_countersunk: 7.3       # ISO 7050 dk theoretical max
+    countersunk: 7.6            # printed countersink Ø at the face, 90°
+    verify: true
